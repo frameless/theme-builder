@@ -87,7 +87,7 @@
     "@nl-design-system-unstable/basis-design-tokens": "3.0.0",
     "@radix-ui/colors": "3.0.0",
     "@utrecht/body-css": "1.2.0",
-    "@utrecht/page-layout-css": "1.1.0",
+    "@utrecht/page-layout-css": "4.0.1",
     "@utrecht/root-css": "1.2.0",
     "@utrecht/table-css": "1.5.0",
     "@utrecht/web-component-library-stencil": "3.1.0",
